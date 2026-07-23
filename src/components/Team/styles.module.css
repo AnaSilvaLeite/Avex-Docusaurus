@@ -1,0 +1,41 @@
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.card {
+  width: 250px;
+  text-align: center;
+}
+
+.foto {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #0097B2;
+  transition: 0.3s;
+}
+
+.foto:hover {
+  transform: scale(1.05);
+}
+
+.card h3 {
+  margin-top: 20px;
+  margin-bottom: 8px;
+}
+
+.card p {
+  color: gray;
+}
+
+.links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 15px;
+}

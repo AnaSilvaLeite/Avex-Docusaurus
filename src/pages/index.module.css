@@ -1,0 +1,43 @@
+/**
+ * CSS files with the .module.css suffix will be treated as CSS modules
+ * and scoped locally.
+ */
+
+
+.heroBanner {
+  padding: 10rem 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+@media screen and (max-width: 996px) {
+  .heroBanner {
+    padding: 1rem;
+  }
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+
+.docButton {
+  border-radius: 70px;
+  transition: all 0.3s ease;
+  background-color: #ffffff;
+  color: #0097B2;
+  text-decoration: none;
+  font-weight: 1;
+  border: none;
+}
+
+
+.logo {
+  width: 300px;
+  margin-bottom: 25px;
+}
